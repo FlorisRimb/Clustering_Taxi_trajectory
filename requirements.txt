@@ -9,3 +9,4 @@ traclus-python
 shapely
 matplotlib
 folium
+ipykernel
