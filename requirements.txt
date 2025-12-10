@@ -1,0 +1,11 @@
+pandas
+numpy
+frechetdist
+dtw-python
+sktime
+setuptools
+st-dbscan
+traclus-python
+shapely
+matplotlib
+folium
